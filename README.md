@@ -1,23 +1,38 @@
 <p><pre align="center">
-<strong>Jeongwhan Choi /</strong> <a href="https://jeongwhanchoi.com">Homepage</a> / <a href="https://jeongwhanchoi.com/cv.pdf">CV</a> / <a href="https://github.com/jeongwhanchoi/CV_of_Failures/blob/main/CV_of_Failures.pdf">CV of Failure</a> / <a href="https://scholar.google.com/citations?user=3MNElkYAAAAJ&hl=en">Google Scholar</a> / <a href="https://www.semanticscholar.org/author/67027632">Semantic Scholar</a> / <a href="https://www.researchgate.net/profile/Jeongwhan-Choi-2">Research Gate</a> / <a href="https://twitter.com/jeongwhan_choi">Twitter</a> / <a href="http://linkedin.com/in/jeongwhanchoi/">LinkedIn</a> / <a href="https://github.com/jeongwhanchoi">GitHub</a> / 
+<strong>Jeongwhan Choi /</strong> <a href="https://jeongwhanchoi.com">Homepage</a> / <a href="https://jeongwhanchoi.com/cv.pdf">CV</a> / <a href="https://www.jeongwhanchoi.com/cv_failures.pdf">CV of Failures</a> / <a href="https://scholar.google.com/citations?user=3MNElkYAAAAJ&hl=en">Google Scholar</a> / <a href="https://www.semanticscholar.org/author/67027632">Semantic Scholar</a> / <a href="https://www.researchgate.net/profile/Jeongwhan-Choi-2">Research Gate</a> / <a href="https://x.com/jeongwhan_choi">X</a> / <a href="http://linkedin.com/in/jeongwhanchoi/">LinkedIn</a> / <a href="https://github.com/jeongwhanchoi">GitHub</a> / 
 </pre></p>
 
 
 ### 📣 News
 
-- (May 26, 2026) "[How Much Memory Do We Need? Adaptive Memory Gate for Neural Operators](https://arxiv.org/abs/2606.13443)" was accepted for an AI4Physics workshop at ICML 2026.
-- (May 16, 2026) A paper I co-authored, "[One Sequential Recommendation Model Pretrained from Synthetic Priors Predicts Multiple Datasets](https://dl.acm.org/doi/10.1145/3770855.3818142)," was accepted to KDD 2026 (Research Track).
-- (May 14, 2026) Received the [Gold Reviewer Award](assets/award/ICML2026-Gold_Reviewer.pdf) at ICML 2026.
-- (Apr 28, 2026) Our AAAI 2026 paper was featured in the [NAIRL Tech Horizon report on NeurIPS 2025 and AAAI 2026](https://nairl.kr/nairl-tech-horizon-neurips-2025%ec%99%80-aaai-2026/) as one of the representative research outcomes from the [National AI Research Lab](https://nairl.kr/).
-- (Apr 9, 2026) Invited to serve as an Area Chair for the [GFM workshop at ICML 2026](https://sites.google.com/view/gfmicml-2026).
-- (Mar 25, 2026) Invited to serve as a reviewer for NeurIPS 2026.
-- (Mar 16, 2026) Selected as the 2026 Jang Young-Sil Fellow Program (Excellence Track), awarded by KAIST's Office of Research Affairs. The fellowship supports outstanding postdoctoral researchers throughout 2026.
-- (Mar 1, 2026) Invited to serve as General Chair of LoG 2026.
-- (Jan 26, 2026) "[Learning Posterior Predictive Distributions for Node Classification from Synthetic Graph Priors](https://openreview.net/forum?id=FmxRzlu0rT)" was accepted in ICLR 2026!
+- (Nov 23, 2026) Started a research visit to the School of Computational Science and Engineering at Georgia Tech as a Visiting Postdoctoral Researcher, hosted by [Prof. B. Aditya Prakash](https://scholar.google.com/citations?user=C-NftTgAAAAJ).
+- (Nov 14, 2026) "GraPE: Expert-Level Prompting for Graph Prompt Learning" was accepted in KDD 2027!
+- (Nov 3, 2026) "Multiple Instance Learning for Anti-Money Laundering in Transaction Networks" was accepted in WSDM 2027!
+- (Oct 26, 2026) Invited to be a reviewer for WWW 2027.
+- (Oct 23, 2026) Invited to be a PC member for IJCAI 2027.
+- (Oct 21, 2026) Invited to serve as an Area Chair for ICML 2027.
+- (Oct 19, 2026) I was selected for the 16th S-OIL Outstanding Dissertation Award (제16회 에쓰-오일 우수학위논문상, IT field) by the [Korean Academy of Science and Technology (KAST, 한국과학기술한림원)](https://www.kast.or.kr) for my Ph.D. dissertation, "[Empowering Deep Learning on Graphs: Tackling Over-smoothing and Over-squashing](https://www.jeongwhanchoi.com/assets/thesis.pdf)", together with [Prof. Sung-Bae Cho](https://scholar.google.com/citations?user=px5LGgMAAAAJ&hl=en).
+- (Oct 16, 2026) I will visit the School of Computational Science and Engineering at Georgia Tech as a Visiting Postdoctoral Researcher from November 2026 to February 2027, hosted by [Prof. B. Aditya Prakash](https://scholar.google.com/citations?user=C-NftTgAAAAJ).
+- (Sep 25, 2026) "Learning Hierarchical Forward Processes For Discrete Diffusion Language Models" was accepted in NeurIPS 2026!
+- (Sep 17, 2026) Invited to serve as an Area Chair for ICLR 2027.
 
 <details>
 <summary>📚 Archived news</summary>
 
+- (Aug 8, 2026) Recognized as the [Best Reviewer](https://kdd2026.kdd.org/kdd-best-reviewers/) for KDD 2026.
+- (Jul 7, 2026) Invited to be a reviewer for KDD 2027.
+- (Jun 24, 2026) I gave two talks at Korea Computer Congress (KCC 2026): "Toward Graph Foundation Models via Synthetic Graph Priors" at the Early-Career Researcher Session ([slides](https://www.jeongwhanchoi.com/assets/talk/KCC2026_ECR_Session.pdf)), and our ICLR 2026 paper "[Learning Posterior Predictive Distributions for Node Classification from Synthetic Graph Priors](https://openreview.net/forum?id=FmxRzlu0rT)" at the Top-Conference Session ([slides](https://www.jeongwhanchoi.com/assets/talk/KCC2026_TopConf_Session.pdf)).
+- (Jun 23, 2026) Invited to be a PC member for AAAI 2027.
+- (Jun 23, 2026) "[One Sequential Recommendation Model Pretrained from Synthetic Priors Predicts Multiple Datasets](https://arxiv.org/abs/2606.15752)" selected for oral presentation at *KDD 2026*
+- (May 26, 2026) "[How Much Memory Do We Need? Adaptive Memory Gate for Neural Operators](https://arxiv.org/abs/2606.13443)" was accepted for an AI4Physics workshop at ICML 2026.
+- (May 16, 2026) A paper I co-authored, "[One Sequential Recommendation Model Pretrained from Synthetic Priors Predicts Multiple Datasets](https://dl.acm.org/doi/10.1145/3770855.3818142)," was accepted to KDD 2026 (Research Track).
+- (May 14, 2026) Received the [Gold Reviewer Award](https://www.jeongwhanchoi.com/assets/award/ICML2026-Gold_Reviewer.pdf) at ICML 2026.
+- (Apr 28, 2026) Our AAAI 2026 paper was featured in the [NAIRL Tech Horizon report on NeurIPS 2025 and AAAI 2026](https://nairl.kr/nairl-tech-horizon-neurips-2025%ec%99%80-aaai-2026/) as one of the representative research outcomes from the [National AI Research Lab](https://nairl.kr/).
+- (Apr 9, 2026) Invited to serve as an Area Chair for the [GFM workshop at ICML 2026](https://sites.google.com/view/gfmicml-2026).
+- (Mar 25, 2026) Invited to serve as a reviewer for NeurIPS 2026.
+- (Mar 16, 2026) Selected as the 2026 Jang Young-Sil Fellow Program (Excellence Track), awarded by KAIST's Office of Research Affairs. The fellowship supports outstanding postdoctoral researchers throughout 2026.
+- (Mar 1, 2026) Invited to serve as General Co-Chair of [LoG 2026](https://logconference.org).
+- (Jan 26, 2026) "[Learning Posterior Predictive Distributions for Node Classification from Synthetic Graph Priors](https://openreview.net/forum?id=FmxRzlu0rT)" was accepted in ICLR 2026!
 - (Nov 19, 2025) I presented "Tackling Over-smoothing and Over-squashing in Deep Learning on Graphs" at the "[Making Decisions with AI](https://pnu-ds.github.io/)" seminar, Pusan National University.
 - (Nov 11, 2025) I received the Best Paper Runner-up Award from KAIST-Samsung Electronics DS Division Industry-Academic Collaboration Program for our paper "Graph Convolutions Enrich the Self-Attention in Transformers!"
 - (Oct 29, 2025) Our paper "[Are Graph Transformers Necessary? Efficient Long-Range Message Passing with Fractal Nodes in MPNNs](https://www.arxiv.org/abs/2511.13010)" has been accepted as an oral presentation at *AAAI 2026*!
@@ -40,10 +55,10 @@
 - (Jan 13, 2025) "FraudCenGCL: Enhancing Fraud Detection via Dual-View Graph Contrastive Learning with Account Centrality Features" was accepted for a workshop at AAAI 2025.
 - (Jan 8, 2025) I received the "Merit Academic Paper Award" from Yonsei University for PANDA (ICML 2024).
 - (Dec 18, 2024) I have been recognized as an Outstanding Reviewer (Top 10%) for KDD 2025 (August Cycle).
-- (Dec 3, 2024) I won a 2024 [Qualcomm Innovation Fellowship](assets/award/QIFK2024.pdf)!
+- (Dec 3, 2024) I won a 2024 [Qualcomm Innovation Fellowship](https://www.jeongwhanchoi.com/assets/award/QIFK2024.pdf)!
 - (Nov 30, 2024) I was recognized as the "Top Reviewer" from LoG 2024.
 - (Nov 5, 2024) I am honored to receive a "Top (8%) Reviewer" award from NeurIPS 2024.
-- (Oct 29, 2024) I am honored to receive the [First Prize (Paper Track on Business Idea Competition)](assets/award/KFTC.jpeg) by the Korea Financial Telecommunications & Clearings Institute (금융결제원).
+- (Oct 29, 2024) I am honored to receive the [First Prize (Paper Track on Business Idea Competition)](https://www.jeongwhanchoi.com/assets/award/KFTC.pdf) by the Korea Financial Telecommunications & Clearings Institute (금융결제원).
 - (Oct 24, 2024) "SCONE: A Novel Stochastic Sampling to Generate Contrastive Views and Hard Negative Samples for Recommendation" was accepted in WSDM 2025.
 - (Oct 23, 2024) I was qualified as a Qualcomm Innovation Fellowship Finalist in the field of AI/ML.
 - (Oct 12, 2024) "Enhanced Fraud Detection in Bank Transfers via Augmented Account Features" was accepted in ICAIF Workshop on Foundation Models for Time Series: Exploring New Frontiers (FMTS) as an oral presentation!
@@ -160,5 +175,5 @@
 | [convert-ppt-to-pdf](https://github.com/jeongwhanchoi/convert-ppt-to-pdf) | Batch-convert PPT/PPTX to PDF via macOS Automator | ![](https://img.shields.io/github/stars/jeongwhanchoi/convert-ppt-to-pdf?style=social) |
 ---
 
-You can check both my [CV](https://jeongwhanchoi.com/cv.pdf) and [CV of Failures](https://github.com/jeongwhanchoi/CV_of_Failures/blob/main/CV_of_Failures.pdf).
+You can check both my [CV](https://jeongwhanchoi.com/cv.pdf) and [CV of Failures](https://www.jeongwhanchoi.com/cv_failures.pdf).
 For more information about me and my work, please visit my [homepage](https://www.jeongwhanchoi.com) and latest updates!
