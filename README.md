@@ -5,6 +5,7 @@
 
 ### 📣 News
 
+- (Dec 1, 2026) "Pencil-DEQ: Learning Equilibrium Equations for Neural Operators" was accepted in AAAI 2027!
 - (Nov 23, 2026) Started a research visit to the School of Computational Science and Engineering at Georgia Tech as a Visiting Postdoctoral Researcher, hosted by [Prof. B. Aditya Prakash](https://scholar.google.com/citations?user=C-NftTgAAAAJ).
 - (Nov 14, 2026) "GraPE: Expert-Level Prompting for Graph Prompt Learning" was accepted in KDD 2027!
 - (Nov 3, 2026) "Multiple Instance Learning for Anti-Money Laundering in Transaction Networks" was accepted in WSDM 2027!
@@ -14,11 +15,11 @@
 - (Oct 19, 2026) I was selected for the 16th S-OIL Outstanding Dissertation Award (제16회 에쓰-오일 우수학위논문상, IT field) by the [Korean Academy of Science and Technology (KAST, 한국과학기술한림원)](https://www.kast.or.kr) for my Ph.D. dissertation, "[Empowering Deep Learning on Graphs: Tackling Over-smoothing and Over-squashing](https://www.jeongwhanchoi.com/assets/thesis.pdf)", together with [Prof. Sung-Bae Cho](https://scholar.google.com/citations?user=px5LGgMAAAAJ&hl=en).
 - (Oct 16, 2026) I will visit the School of Computational Science and Engineering at Georgia Tech as a Visiting Postdoctoral Researcher from November 2026 to February 2027, hosted by [Prof. B. Aditya Prakash](https://scholar.google.com/citations?user=C-NftTgAAAAJ).
 - (Sep 25, 2026) "Learning Hierarchical Forward Processes For Discrete Diffusion Language Models" was accepted in NeurIPS 2026!
-- (Sep 17, 2026) Invited to serve as an Area Chair for ICLR 2027.
 
 <details>
 <summary>📚 Archived news</summary>
 
+- (Sep 17, 2026) Invited to serve as an Area Chair for ICLR 2027.
 - (Aug 8, 2026) Recognized as the [Best Reviewer](https://kdd2026.kdd.org/kdd-best-reviewers/) for KDD 2026.
 - (Jul 7, 2026) Invited to be a reviewer for KDD 2027.
 - (Jun 24, 2026) I gave two talks at Korea Computer Congress (KCC 2026): "Toward Graph Foundation Models via Synthetic Graph Priors" at the Early-Career Researcher Session ([slides](https://www.jeongwhanchoi.com/assets/talk/KCC2026_ECR_Session.pdf)), and our ICLR 2026 paper "[Learning Posterior Predictive Distributions for Node Classification from Synthetic Graph Priors](https://openreview.net/forum?id=FmxRzlu0rT)" at the Top-Conference Session ([slides](https://www.jeongwhanchoi.com/assets/talk/KCC2026_TopConf_Session.pdf)).
