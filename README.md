@@ -5,6 +5,9 @@
 
 ### 📣 News
 
+- (Dec 10, 2026) Selected again for the Jang Young-Sil Fellow Program (Excellence Track) at KAIST! Following a performance evaluation of my first year, the fellowship was extended through December 2027.
+- (Dec 4, 2026) Invited to be a reviewer for the PAKDD 2027 Survey Track.
+- (Dec 2, 2026) Invited to be a PC member for the KDD 2027 Datasets and Benchmarks Track (Cycle 2).
 - (Dec 1, 2026) "Pencil-DEQ: Learning Equilibrium Equations for Neural Operators" was accepted in AAAI 2027!
 - (Nov 23, 2026) Started a research visit to the School of Computational Science and Engineering at Georgia Tech as a Visiting Postdoctoral Researcher, hosted by [Prof. B. Aditya Prakash](https://scholar.google.com/citations?user=C-NftTgAAAAJ).
 - (Nov 14, 2026) "GraPE: Expert-Level Prompting for Graph Prompt Learning" was accepted in KDD 2027!
@@ -12,13 +15,13 @@
 - (Oct 26, 2026) Invited to be a reviewer for WWW 2027.
 - (Oct 23, 2026) Invited to be a PC member for IJCAI 2027.
 - (Oct 21, 2026) Invited to serve as an Area Chair for ICML 2027.
-- (Oct 19, 2026) I was selected for the 16th S-OIL Outstanding Dissertation Award (제16회 에쓰-오일 우수학위논문상, IT field) by the [Korean Academy of Science and Technology (KAST, 한국과학기술한림원)](https://www.kast.or.kr) for my Ph.D. dissertation, "[Empowering Deep Learning on Graphs: Tackling Over-smoothing and Over-squashing](https://www.jeongwhanchoi.com/assets/thesis.pdf)", together with [Prof. Sung-Bae Cho](https://scholar.google.com/citations?user=px5LGgMAAAAJ&hl=en).
-- (Oct 16, 2026) I will visit the School of Computational Science and Engineering at Georgia Tech as a Visiting Postdoctoral Researcher from November 2026 to February 2027, hosted by [Prof. B. Aditya Prakash](https://scholar.google.com/citations?user=C-NftTgAAAAJ).
-- (Sep 25, 2026) "Learning Hierarchical Forward Processes For Discrete Diffusion Language Models" was accepted in NeurIPS 2026!
 
 <details>
 <summary>📚 Archived news</summary>
 
+- (Oct 19, 2026) I was selected for the 16th S-OIL Outstanding Dissertation Award (제16회 에쓰-오일 우수학위논문상, IT field) by the [Korean Academy of Science and Technology (KAST, 한국과학기술한림원)](https://www.kast.or.kr) for my Ph.D. dissertation, "[Empowering Deep Learning on Graphs: Tackling Over-smoothing and Over-squashing](https://www.jeongwhanchoi.com/assets/thesis.pdf)", together with [Prof. Sung-Bae Cho](https://scholar.google.com/citations?user=px5LGgMAAAAJ&hl=en).
+- (Oct 16, 2026) I will visit the School of Computational Science and Engineering at Georgia Tech as a Visiting Postdoctoral Researcher from November 2026 to February 2027, hosted by [Prof. B. Aditya Prakash](https://scholar.google.com/citations?user=C-NftTgAAAAJ).
+- (Sep 25, 2026) "[Learning Hierarchical Forward Processes For Discrete Diffusion Language Models](https://openreview.net/forum?id=kYO08R5mas)" was accepted in NeurIPS 2026!
 - (Sep 17, 2026) Invited to serve as an Area Chair for ICLR 2027.
 - (Aug 8, 2026) Recognized as the [Best Reviewer](https://kdd2026.kdd.org/kdd-best-reviewers/) for KDD 2026.
 - (Jul 7, 2026) Invited to be a reviewer for KDD 2027.
